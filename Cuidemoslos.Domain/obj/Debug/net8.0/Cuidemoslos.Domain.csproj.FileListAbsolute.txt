@@ -1,0 +1,12 @@
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.Domain\bin\Debug\net8.0\Cuidemoslos.Domain.deps.json
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.Domain\bin\Debug\net8.0\Cuidemoslos.Domain.dll
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.Domain\bin\Debug\net8.0\Cuidemoslos.Domain.pdb
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.Domain\obj\Debug\net8.0\Cuidemoslos.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.Domain\obj\Debug\net8.0\Cuidemoslos.Domain.AssemblyInfoInputs.cache
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.Domain\obj\Debug\net8.0\Cuidemoslos.Domain.AssemblyInfo.cs
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.Domain\obj\Debug\net8.0\Cuidemoslos.Domain.csproj.CoreCompileInputs.cache
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.Domain\obj\Debug\net8.0\Cuidemoslos.Domain.sourcelink.json
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.Domain\obj\Debug\net8.0\Cuidemoslos.Domain.dll
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.Domain\obj\Debug\net8.0\refint\Cuidemoslos.Domain.dll
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.Domain\obj\Debug\net8.0\Cuidemoslos.Domain.pdb
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.Domain\obj\Debug\net8.0\ref\Cuidemoslos.Domain.dll

@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\Cuidemoslos.Domain\Cuidemoslos.Domain.csproj" />
+    <ProjectReference Include="..\Cuidemoslos.DAL\Cuidemoslos.DAL.csproj" />
+    <ProjectReference Include="..\Cuidemoslos.Services\Cuidemoslos.Services.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

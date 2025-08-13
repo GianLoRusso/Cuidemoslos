@@ -1,0 +1,598 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Cuidemoslos\\Cuidemoslos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2B9FB200-FC11-4F2E-8204-0F0BCCD3EF63}|Cuidemoslos.Web\\Cuidemoslos.Web.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.web\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B9FB200-FC11-4F2E-8204-0F0BCCD3EF63}|Cuidemoslos.Web\\Cuidemoslos.Web.csproj|solutionrelative:cuidemoslos.web\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B9FB200-FC11-4F2E-8204-0F0BCCD3EF63}|Cuidemoslos.Web\\Cuidemoslos.Web.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.web\\controllers\\moodcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B9FB200-FC11-4F2E-8204-0F0BCCD3EF63}|Cuidemoslos.Web\\Cuidemoslos.Web.csproj|solutionrelative:cuidemoslos.web\\controllers\\moodcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B9FB200-FC11-4F2E-8204-0F0BCCD3EF63}|Cuidemoslos.Web\\Cuidemoslos.Web.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B9FB200-FC11-4F2E-8204-0F0BCCD3EF63}|Cuidemoslos.Web\\Cuidemoslos.Web.csproj|solutionrelative:cuidemoslos.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B9FB200-FC11-4F2E-8204-0F0BCCD3EF63}|Cuidemoslos.Web\\Cuidemoslos.Web.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2B9FB200-FC11-4F2E-8204-0F0BCCD3EF63}|Cuidemoslos.Web\\Cuidemoslos.Web.csproj|solutionrelative:cuidemoslos.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B9D134E-13C6-4092-A975-893CDBD83F29}|Cuidemoslos.Services\\Cuidemoslos.Services.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.services\\extensions\\servicescollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B9D134E-13C6-4092-A975-893CDBD83F29}|Cuidemoslos.Services\\Cuidemoslos.Services.csproj|solutionrelative:cuidemoslos.services\\extensions\\servicescollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CA574A6-447D-4C18-8126-A1283730C910}|Cuidemoslos.BLL\\Cuidemoslos.BLL.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.bll\\extensions\\bllservicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CA574A6-447D-4C18-8126-A1283730C910}|Cuidemoslos.BLL\\Cuidemoslos.BLL.csproj|solutionrelative:cuidemoslos.bll\\extensions\\bllservicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CA574A6-447D-4C18-8126-A1283730C910}|Cuidemoslos.BLL\\Cuidemoslos.BLL.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.bll\\managers\\moodmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CA574A6-447D-4C18-8126-A1283730C910}|Cuidemoslos.BLL\\Cuidemoslos.BLL.csproj|solutionrelative:cuidemoslos.bll\\managers\\moodmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CA574A6-447D-4C18-8126-A1283730C910}|Cuidemoslos.BLL\\Cuidemoslos.BLL.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.bll\\contracts\\imoodmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CA574A6-447D-4C18-8126-A1283730C910}|Cuidemoslos.BLL\\Cuidemoslos.BLL.csproj|solutionrelative:cuidemoslos.bll\\contracts\\imoodmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CA574A6-447D-4C18-8126-A1283730C910}|Cuidemoslos.BLL\\Cuidemoslos.BLL.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.bll\\dtos\\registrarestadorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CA574A6-447D-4C18-8126-A1283730C910}|Cuidemoslos.BLL\\Cuidemoslos.BLL.csproj|solutionrelative:cuidemoslos.bll\\dtos\\registrarestadorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B9D134E-13C6-4092-A975-893CDBD83F29}|Cuidemoslos.Services\\Cuidemoslos.Services.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.services\\implementations\\nullnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B9D134E-13C6-4092-A975-893CDBD83F29}|Cuidemoslos.Services\\Cuidemoslos.Services.csproj|solutionrelative:cuidemoslos.services\\implementations\\nullnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B9D134E-13C6-4092-A975-893CDBD83F29}|Cuidemoslos.Services\\Cuidemoslos.Services.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.services\\implementations\\systemclock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B9D134E-13C6-4092-A975-893CDBD83F29}|Cuidemoslos.Services\\Cuidemoslos.Services.csproj|solutionrelative:cuidemoslos.services\\implementations\\systemclock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B9D134E-13C6-4092-A975-893CDBD83F29}|Cuidemoslos.Services\\Cuidemoslos.Services.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.services\\abstractions\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B9D134E-13C6-4092-A975-893CDBD83F29}|Cuidemoslos.Services\\Cuidemoslos.Services.csproj|solutionrelative:cuidemoslos.services\\abstractions\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B9D134E-13C6-4092-A975-893CDBD83F29}|Cuidemoslos.Services\\Cuidemoslos.Services.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.services\\abstractions\\iclock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B9D134E-13C6-4092-A975-893CDBD83F29}|Cuidemoslos.Services\\Cuidemoslos.Services.csproj|solutionrelative:cuidemoslos.services\\abstractions\\iclock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB834D45-A440-4AA2-979A-39504AC67139}|Cuidemoslos.DAL\\Cuidemoslos.DAL.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.dal\\extensions\\dalservicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB834D45-A440-4AA2-979A-39504AC67139}|Cuidemoslos.DAL\\Cuidemoslos.DAL.csproj|solutionrelative:cuidemoslos.dal\\extensions\\dalservicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB834D45-A440-4AA2-979A-39504AC67139}|Cuidemoslos.DAL\\Cuidemoslos.DAL.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.dal\\repositories\\efcore\\estadoemocionalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB834D45-A440-4AA2-979A-39504AC67139}|Cuidemoslos.DAL\\Cuidemoslos.DAL.csproj|solutionrelative:cuidemoslos.dal\\repositories\\efcore\\estadoemocionalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB834D45-A440-4AA2-979A-39504AC67139}|Cuidemoslos.DAL\\Cuidemoslos.DAL.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.dal\\repositories\\efcore\\pacienterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB834D45-A440-4AA2-979A-39504AC67139}|Cuidemoslos.DAL\\Cuidemoslos.DAL.csproj|solutionrelative:cuidemoslos.dal\\repositories\\efcore\\pacienterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB834D45-A440-4AA2-979A-39504AC67139}|Cuidemoslos.DAL\\Cuidemoslos.DAL.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.dal\\repositories\\interfaces\\iestadoemocionalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB834D45-A440-4AA2-979A-39504AC67139}|Cuidemoslos.DAL\\Cuidemoslos.DAL.csproj|solutionrelative:cuidemoslos.dal\\repositories\\interfaces\\iestadoemocionalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB834D45-A440-4AA2-979A-39504AC67139}|Cuidemoslos.DAL\\Cuidemoslos.DAL.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.dal\\repositories\\interfaces\\ipacienterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB834D45-A440-4AA2-979A-39504AC67139}|Cuidemoslos.DAL\\Cuidemoslos.DAL.csproj|solutionrelative:cuidemoslos.dal\\repositories\\interfaces\\ipacienterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB834D45-A440-4AA2-979A-39504AC67139}|Cuidemoslos.DAL\\Cuidemoslos.DAL.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.dal\\configurations\\alertaconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB834D45-A440-4AA2-979A-39504AC67139}|Cuidemoslos.DAL\\Cuidemoslos.DAL.csproj|solutionrelative:cuidemoslos.dal\\configurations\\alertaconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB834D45-A440-4AA2-979A-39504AC67139}|Cuidemoslos.DAL\\Cuidemoslos.DAL.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.dal\\configurations\\estadoemocionalconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB834D45-A440-4AA2-979A-39504AC67139}|Cuidemoslos.DAL\\Cuidemoslos.DAL.csproj|solutionrelative:cuidemoslos.dal\\configurations\\estadoemocionalconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB834D45-A440-4AA2-979A-39504AC67139}|Cuidemoslos.DAL\\Cuidemoslos.DAL.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.dal\\configurations\\pacienteconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB834D45-A440-4AA2-979A-39504AC67139}|Cuidemoslos.DAL\\Cuidemoslos.DAL.csproj|solutionrelative:cuidemoslos.dal\\configurations\\pacienteconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB834D45-A440-4AA2-979A-39504AC67139}|Cuidemoslos.DAL\\Cuidemoslos.DAL.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.dal\\configurations\\escuelaconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB834D45-A440-4AA2-979A-39504AC67139}|Cuidemoslos.DAL\\Cuidemoslos.DAL.csproj|solutionrelative:cuidemoslos.dal\\configurations\\escuelaconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB834D45-A440-4AA2-979A-39504AC67139}|Cuidemoslos.DAL\\Cuidemoslos.DAL.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.dal\\configurations\\rolconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB834D45-A440-4AA2-979A-39504AC67139}|Cuidemoslos.DAL\\Cuidemoslos.DAL.csproj|solutionrelative:cuidemoslos.dal\\configurations\\rolconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB834D45-A440-4AA2-979A-39504AC67139}|Cuidemoslos.DAL\\Cuidemoslos.DAL.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.dal\\configurations\\usuarioconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB834D45-A440-4AA2-979A-39504AC67139}|Cuidemoslos.DAL\\Cuidemoslos.DAL.csproj|solutionrelative:cuidemoslos.dal\\configurations\\usuarioconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB834D45-A440-4AA2-979A-39504AC67139}|Cuidemoslos.DAL\\Cuidemoslos.DAL.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.dal\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB834D45-A440-4AA2-979A-39504AC67139}|Cuidemoslos.DAL\\Cuidemoslos.DAL.csproj|solutionrelative:cuidemoslos.dal\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70A3B8FC-01D1-4EE3-B5CB-7BDFF8D0DA3C}|Cuidemoslos.Domain\\Cuidemoslos.Domain.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.domain\\entities\\alerta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70A3B8FC-01D1-4EE3-B5CB-7BDFF8D0DA3C}|Cuidemoslos.Domain\\Cuidemoslos.Domain.csproj|solutionrelative:cuidemoslos.domain\\entities\\alerta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70A3B8FC-01D1-4EE3-B5CB-7BDFF8D0DA3C}|Cuidemoslos.Domain\\Cuidemoslos.Domain.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.domain\\entities\\estadoemocional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70A3B8FC-01D1-4EE3-B5CB-7BDFF8D0DA3C}|Cuidemoslos.Domain\\Cuidemoslos.Domain.csproj|solutionrelative:cuidemoslos.domain\\entities\\estadoemocional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70A3B8FC-01D1-4EE3-B5CB-7BDFF8D0DA3C}|Cuidemoslos.Domain\\Cuidemoslos.Domain.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.domain\\entities\\paciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70A3B8FC-01D1-4EE3-B5CB-7BDFF8D0DA3C}|Cuidemoslos.Domain\\Cuidemoslos.Domain.csproj|solutionrelative:cuidemoslos.domain\\entities\\paciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70A3B8FC-01D1-4EE3-B5CB-7BDFF8D0DA3C}|Cuidemoslos.Domain\\Cuidemoslos.Domain.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.domain\\entities\\escuela.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70A3B8FC-01D1-4EE3-B5CB-7BDFF8D0DA3C}|Cuidemoslos.Domain\\Cuidemoslos.Domain.csproj|solutionrelative:cuidemoslos.domain\\entities\\escuela.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70A3B8FC-01D1-4EE3-B5CB-7BDFF8D0DA3C}|Cuidemoslos.Domain\\Cuidemoslos.Domain.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.domain\\entities\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70A3B8FC-01D1-4EE3-B5CB-7BDFF8D0DA3C}|Cuidemoslos.Domain\\Cuidemoslos.Domain.csproj|solutionrelative:cuidemoslos.domain\\entities\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70A3B8FC-01D1-4EE3-B5CB-7BDFF8D0DA3C}|Cuidemoslos.Domain\\Cuidemoslos.Domain.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.domain\\entities\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70A3B8FC-01D1-4EE3-B5CB-7BDFF8D0DA3C}|Cuidemoslos.Domain\\Cuidemoslos.Domain.csproj|solutionrelative:cuidemoslos.domain\\entities\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70A3B8FC-01D1-4EE3-B5CB-7BDFF8D0DA3C}|Cuidemoslos.Domain\\Cuidemoslos.Domain.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.domain\\cuidemoslos.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{70A3B8FC-01D1-4EE3-B5CB-7BDFF8D0DA3C}|Cuidemoslos.Domain\\Cuidemoslos.Domain.csproj|solutionrelative:cuidemoslos.domain\\cuidemoslos.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70A3B8FC-01D1-4EE3-B5CB-7BDFF8D0DA3C}|Cuidemoslos.Domain\\Cuidemoslos.Domain.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.domain\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70A3B8FC-01D1-4EE3-B5CB-7BDFF8D0DA3C}|Cuidemoslos.Domain\\Cuidemoslos.Domain.csproj|solutionrelative:cuidemoslos.domain\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70A3B8FC-01D1-4EE3-B5CB-7BDFF8D0DA3C}|Cuidemoslos.Domain\\Cuidemoslos.Domain.csproj|c:\\cuidemoslos\\cuidemoslos\\cuidemoslos.domain\\enums\\moodvalue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70A3B8FC-01D1-4EE3-B5CB-7BDFF8D0DA3C}|Cuidemoslos.Domain\\Cuidemoslos.Domain.csproj|solutionrelative:cuidemoslos.domain\\enums\\moodvalue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Web\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Cuidemoslos.Web\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Web\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Cuidemoslos.Web\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T15:36:17.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Web\\Program.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.Web\\Program.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Web\\Program.cs",
+              "RelativeToolTip": "Cuidemoslos.Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:35:19.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "Cuidemoslos.Web\\appsettings.json",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Web\\appsettings.json",
+              "RelativeToolTip": "Cuidemoslos.Web\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-13T15:33:56.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IMoodManager.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.BLL\\Contracts\\IMoodManager.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.BLL\\Contracts\\IMoodManager.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.BLL\\Contracts\\IMoodManager.cs",
+              "RelativeToolTip": "Cuidemoslos.BLL\\Contracts\\IMoodManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:17:09.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MoodManager.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.BLL\\Managers\\MoodManager.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.BLL\\Managers\\MoodManager.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.BLL\\Managers\\MoodManager.cs",
+              "RelativeToolTip": "Cuidemoslos.BLL\\Managers\\MoodManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:18:06.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MoodController.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Web\\Controllers\\MoodController.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.Web\\Controllers\\MoodController.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Web\\Controllers\\MoodController.cs",
+              "RelativeToolTip": "Cuidemoslos.Web\\Controllers\\MoodController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:21:05.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BllServiceCollectionExtensions.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.BLL\\Extensions\\BllServiceCollectionExtensions.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.BLL\\Extensions\\BllServiceCollectionExtensions.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.BLL\\Extensions\\BllServiceCollectionExtensions.cs",
+              "RelativeToolTip": "Cuidemoslos.BLL\\Extensions\\BllServiceCollectionExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:18:35.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ServicesCollectionExtensions.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Services\\Extensions\\ServicesCollectionExtensions.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.Services\\Extensions\\ServicesCollectionExtensions.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Services\\Extensions\\ServicesCollectionExtensions.cs",
+              "RelativeToolTip": "Cuidemoslos.Services\\Extensions\\ServicesCollectionExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:20:31.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RegistrarEstadoRequest.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.BLL\\DTOs\\RegistrarEstadoRequest.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.BLL\\DTOs\\RegistrarEstadoRequest.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.BLL\\DTOs\\RegistrarEstadoRequest.cs",
+              "RelativeToolTip": "Cuidemoslos.BLL\\DTOs\\RegistrarEstadoRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:17:39.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NullNotificationService.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Services\\Implementations\\NullNotificationService.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.Services\\Implementations\\NullNotificationService.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Services\\Implementations\\NullNotificationService.cs",
+              "RelativeToolTip": "Cuidemoslos.Services\\Implementations\\NullNotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:20:03.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SystemClock.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Services\\Implementations\\SystemClock.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.Services\\Implementations\\SystemClock.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Services\\Implementations\\SystemClock.cs",
+              "RelativeToolTip": "Cuidemoslos.Services\\Implementations\\SystemClock.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:19:51.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "INotificationService.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Services\\Abstractions\\INotificationService.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.Services\\Abstractions\\INotificationService.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Services\\Abstractions\\INotificationService.cs",
+              "RelativeToolTip": "Cuidemoslos.Services\\Abstractions\\INotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:19:25.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IClock.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Services\\Abstractions\\IClock.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.Services\\Abstractions\\IClock.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Services\\Abstractions\\IClock.cs",
+              "RelativeToolTip": "Cuidemoslos.Services\\Abstractions\\IClock.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:19:12.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DalServiceCollectionExtensions.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.DAL\\Extensions\\DalServiceCollectionExtensions.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.DAL\\Extensions\\DalServiceCollectionExtensions.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.DAL\\Extensions\\DalServiceCollectionExtensions.cs",
+              "RelativeToolTip": "Cuidemoslos.DAL\\Extensions\\DalServiceCollectionExtensions.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAowBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:16:24.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EstadoEmocionalRepository.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.DAL\\Repositories\\EfCore\\EstadoEmocionalRepository.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.DAL\\Repositories\\EfCore\\EstadoEmocionalRepository.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.DAL\\Repositories\\EfCore\\EstadoEmocionalRepository.cs",
+              "RelativeToolTip": "Cuidemoslos.DAL\\Repositories\\EfCore\\EstadoEmocionalRepository.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:15:17.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PacienteRepository.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.DAL\\Repositories\\EfCore\\PacienteRepository.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.DAL\\Repositories\\EfCore\\PacienteRepository.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.DAL\\Repositories\\EfCore\\PacienteRepository.cs",
+              "RelativeToolTip": "Cuidemoslos.DAL\\Repositories\\EfCore\\PacienteRepository.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAkwAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:15:04.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IEstadoEmocionalRepository.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.DAL\\Repositories\\Interfaces\\IEstadoEmocionalRepository.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.DAL\\Repositories\\Interfaces\\IEstadoEmocionalRepository.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.DAL\\Repositories\\Interfaces\\IEstadoEmocionalRepository.cs",
+              "RelativeToolTip": "Cuidemoslos.DAL\\Repositories\\Interfaces\\IEstadoEmocionalRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:12:42.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IPacienteRepository.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.DAL\\Repositories\\Interfaces\\IPacienteRepository.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.DAL\\Repositories\\Interfaces\\IPacienteRepository.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.DAL\\Repositories\\Interfaces\\IPacienteRepository.cs",
+              "RelativeToolTip": "Cuidemoslos.DAL\\Repositories\\Interfaces\\IPacienteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:12:26.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AlertaConfiguration.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.DAL\\Configurations\\AlertaConfiguration.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.DAL\\Configurations\\AlertaConfiguration.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.DAL\\Configurations\\AlertaConfiguration.cs",
+              "RelativeToolTip": "Cuidemoslos.DAL\\Configurations\\AlertaConfiguration.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAkwAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:11:36.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EstadoEmocionalConfiguration.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.DAL\\Configurations\\EstadoEmocionalConfiguration.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.DAL\\Configurations\\EstadoEmocionalConfiguration.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.DAL\\Configurations\\EstadoEmocionalConfiguration.cs",
+              "RelativeToolTip": "Cuidemoslos.DAL\\Configurations\\EstadoEmocionalConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:11:23.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PacienteConfiguration.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.DAL\\Configurations\\PacienteConfiguration.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.DAL\\Configurations\\PacienteConfiguration.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.DAL\\Configurations\\PacienteConfiguration.cs",
+              "RelativeToolTip": "Cuidemoslos.DAL\\Configurations\\PacienteConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:11:09.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EscuelaConfiguration.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.DAL\\Configurations\\EscuelaConfiguration.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.DAL\\Configurations\\EscuelaConfiguration.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.DAL\\Configurations\\EscuelaConfiguration.cs",
+              "RelativeToolTip": "Cuidemoslos.DAL\\Configurations\\EscuelaConfiguration.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAkwAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:10:51.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "RolConfiguration.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.DAL\\Configurations\\RolConfiguration.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.DAL\\Configurations\\RolConfiguration.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.DAL\\Configurations\\RolConfiguration.cs",
+              "RelativeToolTip": "Cuidemoslos.DAL\\Configurations\\RolConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:09:48.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UsuarioConfiguration.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.DAL\\Configurations\\UsuarioConfiguration.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.DAL\\Configurations\\UsuarioConfiguration.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.DAL\\Configurations\\UsuarioConfiguration.cs",
+              "RelativeToolTip": "Cuidemoslos.DAL\\Configurations\\UsuarioConfiguration.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:09:29.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.DAL\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.DAL\\Context\\AppDbContext.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.DAL\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "Cuidemoslos.DAL\\Context\\AppDbContext.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA5wAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:08:31.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Alerta.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Domain\\Entities\\Alerta.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.Domain\\Entities\\Alerta.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Domain\\Entities\\Alerta.cs",
+              "RelativeToolTip": "Cuidemoslos.Domain\\Entities\\Alerta.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:06:58.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "EstadoEmocional.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Domain\\Entities\\EstadoEmocional.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.Domain\\Entities\\EstadoEmocional.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Domain\\Entities\\EstadoEmocional.cs",
+              "RelativeToolTip": "Cuidemoslos.Domain\\Entities\\EstadoEmocional.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:06:45.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Paciente.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Domain\\Entities\\Paciente.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.Domain\\Entities\\Paciente.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Domain\\Entities\\Paciente.cs",
+              "RelativeToolTip": "Cuidemoslos.Domain\\Entities\\Paciente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:06:29.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Escuela.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Domain\\Entities\\Escuela.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.Domain\\Entities\\Escuela.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Domain\\Entities\\Escuela.cs",
+              "RelativeToolTip": "Cuidemoslos.Domain\\Entities\\Escuela.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:06:19.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Domain\\Entities\\Usuario.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.Domain\\Entities\\Usuario.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Domain\\Entities\\Usuario.cs",
+              "RelativeToolTip": "Cuidemoslos.Domain\\Entities\\Usuario.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:05:56.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Rol.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Domain\\Entities\\Rol.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.Domain\\Entities\\Rol.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Domain\\Entities\\Rol.cs",
+              "RelativeToolTip": "Cuidemoslos.Domain\\Entities\\Rol.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:06:04.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Cuidemoslos.Domain",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Domain\\Cuidemoslos.Domain.csproj",
+              "RelativeDocumentMoniker": "Cuidemoslos.Domain\\Cuidemoslos.Domain.csproj",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Domain\\Cuidemoslos.Domain.csproj",
+              "RelativeToolTip": "Cuidemoslos.Domain\\Cuidemoslos.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-13T14:29:18.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Domain\\Common\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.Domain\\Common\\BaseEntity.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Domain\\Common\\BaseEntity.cs",
+              "RelativeToolTip": "Cuidemoslos.Domain\\Common\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:07:48.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "MoodValue.cs",
+              "DocumentMoniker": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Domain\\Enums\\MoodValue.cs",
+              "RelativeDocumentMoniker": "Cuidemoslos.Domain\\Enums\\MoodValue.cs",
+              "ToolTip": "C:\\Cuidemoslos\\Cuidemoslos\\Cuidemoslos.Domain\\Enums\\MoodValue.cs",
+              "RelativeToolTip": "Cuidemoslos.Domain\\Enums\\MoodValue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T15:07:26.691Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

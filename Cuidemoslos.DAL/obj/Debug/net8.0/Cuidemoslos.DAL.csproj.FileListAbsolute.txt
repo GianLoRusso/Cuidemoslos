@@ -1,0 +1,16 @@
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.DAL\bin\Debug\net8.0\Cuidemoslos.DAL.deps.json
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.DAL\bin\Debug\net8.0\Cuidemoslos.DAL.dll
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.DAL\bin\Debug\net8.0\Cuidemoslos.DAL.pdb
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.DAL\bin\Debug\net8.0\Cuidemoslos.Domain.dll
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.DAL\bin\Debug\net8.0\Cuidemoslos.Domain.pdb
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.DAL\obj\Debug\net8.0\Cuidemoslos.DAL.csproj.AssemblyReference.cache
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.DAL\obj\Debug\net8.0\Cuidemoslos.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.DAL\obj\Debug\net8.0\Cuidemoslos.DAL.AssemblyInfoInputs.cache
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.DAL\obj\Debug\net8.0\Cuidemoslos.DAL.AssemblyInfo.cs
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.DAL\obj\Debug\net8.0\Cuidemoslos.DAL.csproj.CoreCompileInputs.cache
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.DAL\obj\Debug\net8.0\Cuidemoslos.DAL.sourcelink.json
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.DAL\obj\Debug\net8.0\Cuidemos.0B18014D.Up2Date
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.DAL\obj\Debug\net8.0\Cuidemoslos.DAL.dll
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.DAL\obj\Debug\net8.0\refint\Cuidemoslos.DAL.dll
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.DAL\obj\Debug\net8.0\Cuidemoslos.DAL.pdb
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.DAL\obj\Debug\net8.0\ref\Cuidemoslos.DAL.dll

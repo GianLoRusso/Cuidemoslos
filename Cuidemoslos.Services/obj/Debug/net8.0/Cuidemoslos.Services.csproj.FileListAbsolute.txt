@@ -1,0 +1,5 @@
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.Services\obj\Debug\net8.0\Cuidemoslos.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.Services\obj\Debug\net8.0\Cuidemoslos.Services.AssemblyInfoInputs.cache
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.Services\obj\Debug\net8.0\Cuidemoslos.Services.AssemblyInfo.cs
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.Services\obj\Debug\net8.0\Cuidemoslos.Services.csproj.CoreCompileInputs.cache
+C:\Cuidemoslos\Cuidemoslos\Cuidemoslos.Services\obj\Debug\net8.0\Cuidemoslos.Services.sourcelink.json
